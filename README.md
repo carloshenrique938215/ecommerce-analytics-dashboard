@@ -65,8 +65,8 @@ git clone https://github.com/carloshenrique938215/ecommerce-analytics-dashboard.
 
 **Carlos Henrique**  
 Estudante de Análise e Desenvolvimento de Sistemas e aspirante a Analista de Dados.  
-LinkedIn: [seu-linkedin](https://www.linkedin.com/in/seu-perfil)  
-GitHub: [seu-usuario](https://github.com/seu-usuario)
+LinkedIn: www.linkedin.com/in/carlos-henrique-319a48390
+GitHub: https://github.com/carloshenrique938215
 
 ---
 
